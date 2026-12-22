@@ -23,8 +23,8 @@ export default App;
 
 const styles = StyleSheet.create({
     container :{
-       justifyContent: 'center', //Centered horizontally
-       alignItems: 'center', //Centered vertically
+       justifyContent: 'center', // Centered vertically (main axis)
+       alignItems: 'center', // Centered horizontally (cross axis)
        flex:1
     }
 });
